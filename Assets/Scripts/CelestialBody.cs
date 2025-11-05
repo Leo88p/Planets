@@ -3,6 +3,7 @@ using UnityEngine;
 public class CelestialBody : MonoBehaviour
 {
     public bool isSun;
+    public bool isSheep;
     public float rotationSpeed;
     [HideInInspector] public Rigidbody body;
     [HideInInspector] public Vector3 initialPosition;
