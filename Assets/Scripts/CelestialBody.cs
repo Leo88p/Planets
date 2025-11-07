@@ -3,10 +3,11 @@ using UnityEngine;
 public class CelestialBody : MonoBehaviour
 {
     public bool isSun;
-    public bool isSheep;
+    public bool isShip;
     public float rotationSpeed;
     [HideInInspector] public Rigidbody body;
     [HideInInspector] public Vector3 initialPosition;
+    [HideInInspector] public Vector3 initialVelocity;
     void Awake()
     {
         body = GetComponent<Rigidbody>();

@@ -6,7 +6,7 @@ public class GravitationalManager : MonoBehaviour
 {
 
     List<CelestialBody> celestialBodies = new List<CelestialBody>();
-    public float gravitationalConstant = 1f;
+    public float gravitationalConstant = 0.0001f;
     public bool setupInitialOrbits = true;
     public bool enableGravity = true;
 
@@ -95,6 +95,7 @@ public class GravitationalManager : MonoBehaviour
 
             primaryBody.linearVelocity += primaryVelocity;
             orbitingBody.linearVelocity = orbitingVelocity;
+            celestialBodies[i].initialVelocity = orbitingVelocity;
         }
     }
 }
